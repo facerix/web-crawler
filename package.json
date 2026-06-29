@@ -1,0 +1,14 @@
+{
+  "name": "web-crawler",
+  "version": "1.0.0",
+  "description": "A simple, polite, config-driven web crawler using only Node.js built-ins.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

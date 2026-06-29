@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    "https://example.com"
+  ],
+  "outputDir": "./downloaded",
+  "scope": "seeds-only",
+  "maxDepth": 0,
+  "maxPages": 100,
+  "concurrency": 4,
+  "perHostDelayMs": 1000,
+  "respectRobots": true,
+  "userAgent": "SimpleCrawler/1.0 (+https://github.com/facerix)",
+  "timeoutMs": 15000,
+  "retries": 2
+}
